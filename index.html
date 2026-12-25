@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Holiday Home – Vakantiehuis te huur</title>
+  <meta name="description" content="Huur ons sfeervolle vakantiehuis. Bekijk de beschikbaarheid, prijzen en vraag direct een reservering aan.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="logo">
+        <img src="assets/img/favicon.svg" alt="" width="32" height="32">
+        <span>My Holiday Home</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu openen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#huis">Het huis</a></li>
+        <li><a href="#faciliteiten">Faciliteiten</a></li>
+        <li><a href="#fotos">Foto's</a></li>
+        <li><a href="#prijzen">Prijzen</a></li>
+        <li><a href="#beschikbaarheid">Beschikbaarheid</a></li>
+        <li><a href="#contact" class="btn btn-small">Reserveren</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Vakantiehuis te huur</p>
+        <h1>Even helemaal weg,<br>in je eigen vakantiehuis</h1>
+        <p class="lead">Een rustige, sfeervolle plek voor maximaal <strong data-config="maxGuests">6</strong> personen. Volledig ingericht, met tuin en alle comfort om echt tot rust te komen.</p>
+
+        <form class="quick-book" id="quickBook">
+          <label>
+            <span>Aankomst</span>
+            <input type="date" name="arrival" required>
+          </label>
+          <label>
+            <span>Vertrek</span>
+            <input type="date" name="departure" required>
+          </label>
+          <label>
+            <span>Gasten</span>
+            <select name="guests"></select>
+          </label>
+          <button type="submit" class="btn">Bekijk prijs</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- HET HUIS -->
+    <section class="section" id="huis">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Het huis</p>
+          <h2>Thuiskomen op vakantie</h2>
+          <p>Ons vakantiehuis is met zorg ingericht, zodat jij je vanaf het eerste moment thuis voelt. Lichte ruimtes, comfortabele bedden en een tuin waar je ’s ochtends rustig koffie drinkt en ’s avonds nog lang buiten zit.</p>
+          <p>Vanuit het huis ben je snel in de natuur, in het dorp voor de dagelijkse boodschappen en bij de leukste uitjes in de omgeving.</p>
+          <ul class="stats">
+            <li><strong data-config="maxGuests">6</strong><span>gasten</span></li>
+            <li><strong data-config="bedrooms">3</strong><span>slaapkamers</span></li>
+            <li><strong data-config="bathrooms">2</strong><span>badkamers</span></li>
+            <li><strong data-config="size">110</strong><span>m²</span></li>
+          </ul>
+        </div>
+        <div class="photo photo-tall ph-living" role="img" aria-label="Woonkamer van het vakantiehuis">
+          <span class="photo-label">Woonkamer</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FACILITEITEN -->
+    <section class="section section-alt" id="faciliteiten">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Faciliteiten</p>
+          <h2>Alles wat je nodig hebt</h2>
+        </div>
+        <ul class="features">
+          <li><span class="ico">📶</span><h3>Snelle wifi</h3><p>Gratis glasvezel-internet in het hele huis.</p></li>
+          <li><span class="ico">🍳</span><h3>Volledige keuken</h3><p>Oven, vaatwasser, koffiemachine en alle keukenspullen.</p></li>
+          <li><span class="ico">🌳</span><h3>Eigen tuin</h3><p>Omheinde tuin met terras, loungeset en barbecue.</p></li>
+          <li><span class="ico">🅿️</span><h3>Gratis parkeren</h3><p>Parkeerplaats op eigen terrein, direct bij het huis.</p></li>
+          <li><span class="ico">🛏️</span><h3>Linnengoed inbegrepen</h3><p>Bedden zijn opgemaakt bij aankomst, handdoeken liggen klaar.</p></li>
+          <li><span class="ico">🔥</span><h3>Houtkachel</h3><p>Gezellig in het voor- en najaar, hout is aanwezig.</p></li>
+          <li><span class="ico">🧺</span><h3>Wasmachine</h3><p>Wasmachine en droger voor langere verblijven.</p></li>
+          <li><span class="ico">🚲</span><h3>Fietsen</h3><p>Fietsen te leen om de omgeving te ontdekken.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FOTO'S -->
+    <section class="section" id="fotos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Foto's</p>
+          <h2>Een kijkje binnen</h2>
+        </div>
+        <div class="gallery">
+          <button class="photo ph-exterior g-wide" data-caption="Het huis"><span class="photo-label">Het huis</span></button>
+          <button class="photo ph-kitchen" data-caption="Keuken"><span class="photo-label">Keuken</span></button>
+          <button class="photo ph-bedroom" data-caption="Slaapkamer"><span class="photo-label">Slaapkamer</span></button>
+          <button class="photo ph-garden" data-caption="Tuin & terras"><span class="photo-label">Tuin &amp; terras</span></button>
+          <button class="photo ph-bath" data-caption="Badkamer"><span class="photo-label">Badkamer</span></button>
+          <button class="photo ph-area g-wide" data-caption="De omgeving"><span class="photo-label">De omgeving</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIJZEN -->
+    <section class="section section-alt" id="prijzen">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Prijzen</p>
+          <h2>Heldere prijzen, geen verrassingen</h2>
+          <p>Prijzen per nacht voor het hele huis. Schoonmaakkosten worden eenmalig per verblijf berekend.</p>
+        </div>
+        <div class="prices" id="priceCards"></div>
+        <p class="note" id="priceNote"></p>
+      </div>
+    </section>
+
+    <!-- BESCHIKBAARHEID -->
+    <section class="section" id="beschikbaarheid">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Beschikbaarheid</p>
+          <h2>Wanneer ben je welkom?</h2>
+          <p>Klik op je aankomstdatum en daarna op je vertrekdatum om direct je prijs te zien.</p>
+        </div>
+        <div class="calendar-wrap">
+          <div class="calendar-controls">
+            <button class="cal-nav" id="calPrev" aria-label="Vorige maanden">‹</button>
+            <button class="cal-nav" id="calNext" aria-label="Volgende maanden">›</button>
+          </div>
+          <div class="calendar" id="calendar"></div>
+          <div class="legend">
+            <span><i class="lg lg-free"></i>Beschikbaar</span>
+            <span><i class="lg lg-booked"></i>Bezet</span>
+            <span><i class="lg lg-sel"></i>Jouw selectie</span>
+          </div>
+        </div>
+        <div class="summary" id="summary" hidden></div>
+      </div>
+    </section>
+
+    <!-- CONTACT / RESERVEREN -->
+    <section class="section section-dark" id="contact">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Reserveren</p>
+          <h2>Vraag je verblijf aan</h2>
+          <p>Vul het formulier in en wij laten binnen 24 uur weten of je periode bevestigd is. Je zit nergens aan vast tot je de bevestiging hebt ontvangen.</p>
+          <ul class="contact-list">
+            <li>✉️ <a data-config-href="email" href="mailto:info@myholidayhome.nl"><span data-config="email">info@myholidayhome.nl</span></a></li>
+            <li>📍 <span data-config="location">Nederland</span></li>
+          </ul>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="row">
+            <label><span>Naam</span><input type="text" name="name" required autocomplete="name"></label>
+            <label><span>E-mail</span><input type="email" name="email" required autocomplete="email"></label>
+          </div>
+          <div class="row">
+            <label><span>Aankomst</span><input type="date" name="arrival" required></label>
+            <label><span>Vertrek</span><input type="date" name="departure" required></label>
+          </div>
+          <div class="row">
+            <label><span>Aantal gasten</span><select name="guests"></select></label>
+            <label><span>Telefoon (optioneel)</span><input type="tel" name="phone" autocomplete="tel"></label>
+          </div>
+          <label><span>Bericht</span><textarea name="message" rows="4" placeholder="Vragen of wensen? Laat het ons weten."></textarea></label>
+          <p class="form-total" id="formTotal"></p>
+          <button type="submit" class="btn btn-light">Reservering aanvragen</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">Veelgestelde vragen</p>
+          <h2>Goed om te weten</h2>
+        </div>
+        <details><summary>Hoe laat kan ik inchecken en uitchecken?</summary><p>Inchecken kan vanaf <span data-config="checkIn">15:00</span> uur, uitchecken vóór <span data-config="checkOut">10:00</span> uur. In overleg is er vaak meer mogelijk.</p></details>
+        <details><summary>Wat is het minimum aantal nachten?</summary><p>Je verblijft minimaal <span data-config="minNights">2</span> nachten. In het hoogseizoen kan dit afwijken, zie de prijzen hierboven.</p></details>
+        <details><summary>Zijn huisdieren welkom?</summary><p>Eén goed opgevoede hond is welkom in overleg. Laat het ons weten bij je aanvraag.</p></details>
+        <details><summary>Hoe werkt betalen?</summary><p>Na onze bevestiging ontvang je een betaalverzoek voor de aanbetaling van 30%. Het restant betaal je uiterlijk 4 weken voor aankomst.</p></details>
+        <details><summary>Wat zijn de annuleringsvoorwaarden?</summary><p>Tot 6 weken voor aankomst kosteloos annuleren, op de aanbetaling na. Daarna wordt het volledige bedrag in rekening gebracht. Een annuleringsverzekering is aan te raden.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> My Holiday Home</p>
+      <p><a href="#top">Terug naar boven ↑</a></p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Sluiten">×</button>
+    <div class="lb-photo photo"></div>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
