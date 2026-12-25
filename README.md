@@ -20,4 +20,5 @@ Het formulier opent het e-mailprogramma van de bezoeker met een ingevulde aanvra
 
 ## Live zetten
 
-Push naar de `main` branch op GitHub en klik in Plesk bij *Git* op **Pull updates** (of zet automatische deployment aan).
+Push naar de `main` branch op GitHub. Een webhook op GitHub laat Plesk de wijziging direct ophalen en publiceren in `/httpdocs`.
+Gebeurt dat niet, klik dan in Plesk bij *Git* op **Nu pull uitvoeren**.
