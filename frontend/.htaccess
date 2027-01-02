@@ -1,0 +1,10 @@
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  # Browsers always check for a newer version after an update.
+  <FilesMatch "\.(html|css|js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Keeps test sites out of search engines.
+  SetEnvIfNoCase Host "^test" IS_TEST
+  Header always set X-Robots-Tag "noindex, nofollow" env=IS_TEST
+</IfModule>

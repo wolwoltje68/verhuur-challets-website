@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Beheer – My Holiday Home</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="beheer.css">
+</head>
+<body>
+  <p class="test-banner" id="testBanner" hidden>TESTOMGEVING</p>
+  <header>
+    <h1>Beheer</h1>
+    <nav id="nav" hidden>
+      <button type="button" data-tab="bookings">Aanvragen</button>
+      <button type="button" data-tab="blocks">Geblokkeerd</button>
+      <button type="button" data-tab="settings">Instellingen</button>
+      <button type="button" id="logout">Uitloggen</button>
+    </nav>
+  </header>
+
+  <main>
+    <p id="message" role="status" hidden></p>
+
+    <form id="login" class="card narrow" hidden>
+      <h2>Inloggen</h2>
+      <label>E-mailadres <input type="email" name="email" required autocomplete="username"></label>
+      <label>Wachtwoord <input type="password" name="password" required autocomplete="current-password"></label>
+      <button class="primary">Inloggen</button>
+    </form>
+
+    <form id="setup" class="card narrow" hidden>
+      <h2>Beheerder aanmaken</h2>
+      <p>Dit kan één keer. De installatiesleutel staat als <code>setup_key</code> in het configuratiebestand op de server.</p>
+      <label>Installatiesleutel <input type="password" name="key" required autocomplete="off"></label>
+      <label>E-mailadres <input type="email" name="email" required autocomplete="username"></label>
+      <label>Wachtwoord (minstens 12 tekens) <input type="password" name="password" required minlength="12" maxlength="72" autocomplete="new-password"></label>
+      <button class="primary">Aanmaken</button>
+    </form>
+
+    <section id="bookings" hidden>
+      <h2>Aanvragen</h2>
+      <div id="bookingList"></div>
+    </section>
+
+    <section id="blocks" hidden>
+      <h2>Geblokkeerde periodes</h2>
+      <p>In deze periodes kan niemand boeken, bijvoorbeeld voor eigen gebruik of onderhoud. Op de laatste dag kan weer iemand aankomen.</p>
+      <form id="blockForm" class="card row">
+        <label>Van <input type="date" name="from" required></label>
+        <label>Tot <input type="date" name="to" required></label>
+        <label>Notitie (alleen voor jou) <input type="text" name="note" maxlength="200"></label>
+        <button class="primary">Blokkeren</button>
+      </form>
+      <div id="blockList"></div>
+    </section>
+
+    <form id="settings" hidden>
+      <h2>Instellingen</h2>
+      <fieldset class="card row">
+        <legend>Contact</legend>
+        <label>E-mailadres op de website <input type="email" name="email"></label>
+        <label>Meldingen van aanvragen naar <input type="email" name="notifyEmail"></label>
+        <label>Locatie <input type="text" name="location" maxlength="120"></label>
+      </fieldset>
+      <fieldset class="card row">
+        <legend>Het huis</legend>
+        <label>Gasten <input type="number" name="maxGuests" min="1" max="50" required></label>
+        <label>Slaapkamers <input type="number" name="bedrooms" min="0" max="50" required></label>
+        <label>Badkamers <input type="number" name="bathrooms" min="0" max="50" required></label>
+        <label>Oppervlakte (m²) <input type="number" name="size" min="1" max="5000" required></label>
+        <label>Inchecken vanaf <input type="time" name="checkIn" required></label>
+        <label>Uitchecken vóór <input type="time" name="checkOut" required></label>
+      </fieldset>
+      <fieldset class="card row">
+        <legend>Prijzen</legend>
+        <label>Schoonmaak per verblijf (€) <input type="number" name="cleaningFee" min="0" max="10000" step="0.01" required></label>
+        <label>Toeristenbelasting p.p.p.n. (€) <input type="number" name="touristTax" min="0" max="100" step="0.01" required></label>
+      </fieldset>
+      <fieldset class="card">
+        <legend>Seizoenen</legend>
+        <p>Past een dag in meer seizoenen, dan geldt het bovenste. De laatste regel geldt voor alle overige dagen.</p>
+        <div id="seasons"></div>
+        <button type="button" id="addSeason">Seizoen toevoegen</button>
+      </fieldset>
+      <button class="primary">Instellingen opslaan</button>
+    </form>
+  </main>
+  <script src="beheer.js"></script>
+</body>
+</html>

@@ -164,7 +164,7 @@
           <h2>Vraag je verblijf aan</h2>
           <p>Vul het formulier in en wij laten binnen 24 uur weten of je periode bevestigd is. Je zit nergens aan vast tot je de bevestiging hebt ontvangen.</p>
           <ul class="contact-list">
-            <li>✉️ <a data-config-href="email" href="mailto:info@myholidayhome.nl"><span data-config="email">info@myholidayhome.nl</span></a></li>
+            <li data-config-email hidden>✉️ <a href="#contact"><span data-config="email"></span></a></li>
             <li>📍 <span data-config="location">Nederland</span></li>
           </ul>
         </div>
@@ -182,6 +182,7 @@
             <label><span>Telefoon (optioneel)</span><input type="tel" name="phone" autocomplete="tel"></label>
           </div>
           <label><span>Bericht</span><textarea name="message" rows="4" placeholder="Vragen of wensen? Laat het ons weten."></textarea></label>
+          <label class="extra-field" aria-hidden="true"><span>Website</span><input type="text" name="website" tabindex="-1" autocomplete="off"></label>
           <p class="form-total" id="formTotal"></p>
           <button type="submit" class="btn btn-light">Reservering aanvragen</button>
           <p class="form-msg" id="formMsg" role="status"></p>

@@ -1,0 +1,19 @@
+# Lokaal draaien: docker compose -f dev/docker-compose.yml up --build
+# Website http://localhost:8101, backend http://localhost:8102, beheer http://localhost:8103
+services:
+  web:
+    build: .
+    depends_on: [db]
+    ports: ["127.0.0.1:8101:8101", "127.0.0.1:8102:8102", "127.0.0.1:8103:8103"]
+    environment:
+      VERHUUR_CONFIG: /srv/site/dev/config.php
+    volumes:
+      - ..:/srv/site:ro
+      - ./vhosts.conf:/etc/apache2/sites-enabled/000-default.conf:ro
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_DATABASE: verhuur
+      MARIADB_USER: verhuur
+      MARIADB_PASSWORD: alleen-lokaal
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"

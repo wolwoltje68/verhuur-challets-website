@@ -230,3 +230,9 @@ details p { color: var(--muted); margin: .8em 0 0; }
   .calendar-wrap { padding: 20px 12px; }
   .calendar-controls { top: 14px; left: 10px; right: 10px; }
 }
+
+/* ---------- backend ---------- */
+.extra-field { position: absolute; left: -9999px; }
+.btn:disabled { opacity: .6; cursor: default; transform: none; }
+[hidden] { display: none !important; }
+.test-banner { position: fixed; bottom: 0; left: 0; right: 0; z-index: 90; background: #ffd34d; color: #1e2422; text-align: center; font-size: .85rem; font-weight: 600; padding: 4px; }
